@@ -1,0 +1,54 @@
+body{
+  background-color: pink;
+}
+
+.heading{
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.heading h1{
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  text-decoration: underline;
+}
+.heading i{
+  font-weight: 600;
+  font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+.app{
+  width: 500px;
+  height: 700px;
+  background-color: palevioletred;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  margin:auto;
+  border: 20px double plum;
+}
+
+.inputWrapper{
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.inputWrapper button{
+  width: 30px;
+  height: 30px;
+  border-radius: 10px;
+  border: 5px solid rgb(241, 191, 241);
+}
+
+button:hover{
+  background-color: deeppink;
+}
+.box{
+  width: 300px;
+  height: 30px;
+  border-radius: 50px;
+  border: 5px solid rgb(241, 191, 241);
+  padding-left: 10px;
+}
